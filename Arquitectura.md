@@ -1,7 +1,7 @@
 ## Caso de uso de prueba: Guardar un nuevo turno agendado.
 
 ## FRONT 
-### agenda.js
+### turno.js
 Enviar datos del turno para la request al componente correspondiente.
 
 ### api.js
