@@ -1,19 +1,19 @@
 ## Caso de uso de prueba: Guardar un nuevo turno agendado.
 
 ## FRONT 
-### turno.js
-Enviar datos del turno para la request al componente correspondiente.
+### Turno.js
+Envia datos del nuevo turno para la request al componente Api.js.
 
 ### api.js
-Genera POST request y lo envia al back
+Genera POST request con los datos del nuevo turno mediante axios, y envia la request al endpoint 'turnos/' en el back.
 
 ## BACK
 
-### WebService / Controller
-Recibe el request y le pasa los datos al service. Dependiendo de lo que devuelva el service, enviara en la response una confirmación de que se agendo el turno, o que no se pudo guardar.
+### TurnoController
+Recibe la request y le pasa los datos a TurnoService. Dependiendo de lo que devuelva el service, enviara en la response una confirmación de que se agendo el turno, o un aviso de que no se pudo guardar.
 
-### Service
-Recibe los datos de la request y se los pasa al persitence. Devuelve los datos necesarios para la respuesta del request. Si ocurre algun error, arrojara una excepcion. 
+### TurnoService
+Recibe los datos enviados por el controller y se los pasa al TurnoDAO. Devuelve el turno creado. Si ocurre algún error, arrojara una excepción. 
 
-### Persistence
+### TurnoDAO
 Realiza la inserción del turno en la base de datos a partir de los datos recibidos.
