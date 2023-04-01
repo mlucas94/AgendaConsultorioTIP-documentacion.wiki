@@ -17,3 +17,8 @@ Recibe los datos enviados por el controller y se los pasa al TurnoDAO. Devuelve 
 
 ### TurnoDAO
 Realiza la inserción del turno en la base de datos a partir de los datos recibidos.
+
+## DB
+
+### Tabla Turnos
+Tabla donde se encuentran persistidos los turnos agendados. Posee 5 datos: id, horario_inicio, horario_fin, tipo, paciente_id 
