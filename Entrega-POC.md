@@ -3,7 +3,8 @@
 - Crear y persistir un turno
 - Visualizar lista de turnos
 - Visualizar datos de turnos
-- Validaciones básicas de creación de turnos
+- Validaciones sobre datos de turno nuevo en vista de formulario de creacion.
+- Validaciones sobre turnos recibidos en backend.
 
 ## Casos de uso
 
