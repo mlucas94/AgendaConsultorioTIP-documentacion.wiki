@@ -1,9 +1,9 @@
 ## Funcionalidades Nuevas
 
-### - Crear y persistir un turno
-### - Visualizar lista de turnos
-### - Visualizar datos de turnos
-### - Validaciones básicas de creación de turnos
+- Crear y persistir un turno
+- Visualizar lista de turnos
+- Visualizar datos de turnos
+- Validaciones básicas de creación de turnos
 
 ## Casos de uso
 
