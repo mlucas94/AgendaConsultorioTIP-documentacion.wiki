@@ -1,19 +1,19 @@
 ## Caso de uso de prueba: Guardar un nuevo turno agendado.
 
 ## FRONT 
-### Turno.js
-Envia datos del nuevo turno para la request al componente Api.js.
+### NuevoTurno.js
+Contiene elementos de formulario en los cuales se introducen los datos del turno para agendar. Se realizan validaciones básicas sobre los datos ingresados. Función handleAgendarTurno es llamada al oprimir 'Guardar', la cual a su vez llama a la función agendarTurno de Api.js. Al usuario se le da entonces la opción de ingresar un nuevo turno, o volver al listado de turnos.
 
-### api.js
-Genera POST request con los datos del nuevo turno mediante axios, y envia la request al endpoint 'turnos/' en el back.
+### Api.js
+Genera POST request con los datos del nuevo turno mediante axios, y envía la request al endpoint 'turnos/' en el back.
 
 ## BACK
 
 ### TurnoController
-Recibe la request y le pasa los datos a TurnoService. Dependiendo de lo que devuelva el service, enviara en la response una confirmación de que se agendo el turno, o un aviso de que no se pudo guardar.
+Recibe la request en el endpoint de POST '/turnos', lo que ejecutara el metodo 'crearTurno', que extrae del body de la request los datos del nuevo turno. Llama entonces a la funcion 'guardarTurno' de TurnoService, a la cual le pasa dichos datos.
 
 ### TurnoService
-Recibe los datos enviados por el controller y se los pasa al TurnoDAO. Devuelve el turno creado. Si ocurre algún error, arrojara una excepción. 
+Recibe los datos enviados por el controller y chequea que los datos del turno sean validos, luego se los pasa al TurnoDAO mediante el método 'save'. Si no se cumplen las validaciones u ocurre algún error, arrojara una excepción que contendrá un mensaje explicando que validación fallo, o que error ocurrió. 
 
 ### TurnoDAO
 Realiza la inserción del turno en la base de datos a partir de los datos recibidos.
@@ -21,4 +21,9 @@ Realiza la inserción del turno en la base de datos a partir de los datos recibi
 ## DB
 
 ### Tabla Turnos
-Tabla donde se encuentran persistidos los turnos agendados. Posee 5 datos: id, horario_inicio, horario_fin, tipo, paciente_id 
+Tabla donde se encuentran persistidos los turnos agendados. Posee 5 datos:
+- id: un Long, que sirve como clave primaria de la entidad
+- horario_inicio: Timestamp que indica el horario en el que será el turno.
+- horario_fin: Timestamp que indica el horario para el cual se espera haber finalizado con el turno.
+- tipo: String. Indica que el proposito del turno.
+- paciente_id: Long. Clave foránea con la que se identifica a que paciente  pertenece el turno agendado.
