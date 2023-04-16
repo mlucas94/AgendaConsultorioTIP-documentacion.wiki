@@ -1,5 +1,7 @@
 ## Caso de uso de prueba: Guardar un nuevo turno agendado.
 
+![Arquitectura TIP 2021](https://user-images.githubusercontent.com/48971394/232326041-fa8f017b-09c3-4938-b1a9-c1bc9114bf4b.jpeg)
+
 ## FRONT 
 ### NuevoTurno.js
 Contiene elementos de formulario en los cuales se introducen los datos del turno para agendar. Se realizan validaciones básicas sobre los datos ingresados. Función handleAgendarTurno es llamada al oprimir 'Guardar', la cual a su vez llama a la función agendarTurno de Api.js. Al usuario se le da entonces la opción de ingresar un nuevo turno, o volver al listado de turnos.
@@ -21,7 +23,7 @@ Realiza la inserción del turno en la base de datos a partir de los datos recibi
 ## DB
 
 ### Tabla Turnos
-Tabla donde se encuentran persistidos los turnos agendados. Posee 5 datos:
+Tabla donde se persisten los turnos agendados. Contiene 5 datos:
 - id: un Long, que sirve como clave primaria de la entidad
 - horario_inicio: Timestamp que indica el horario en el que será el turno.
 - horario_fin: Timestamp que indica el horario para el cual se espera haber finalizado con el turno.
