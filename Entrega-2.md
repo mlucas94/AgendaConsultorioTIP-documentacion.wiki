@@ -1,0 +1,7 @@
+# Entrega 2
+
+![Entrega 2 diagrama](https://github.com/mlucas94/AgendaConsultorioTIP-documentacion/assets/48971394/e8d260cf-8253-4c9d-bc82-e15e454b83b7)
+
+* Como usuario, se puede ingresar a la pantalla de calendario, donde se puede elegir un día en el calendario, lo cual abre un menú donde puede elegir generar un turno Nuevo. El sistema ofrece los horarios posibles de ese día para el tipo de turno seleccionado, dependiendo del tipo de turno seleccionado. Luego de elegir el paciente, se puede seleccionar el horario para el nuevo turno oprimiendo uno de los botones que representa un horario de inicio, y confirmando el horario seleccionado. El sistema confirmara el correcto agendado del turno, y permitirá agendar un nuevo turno, o volver al inicio.
+
+* Como usuario, se puede acceder al formulario para agendar un nuevo paciente, donde se presentara un formulario solicitando los datos necesarios para la creación del paciente. Una ves los campos estén completados, se presiona el botón de envió y se verificaran que los datos ingresados sean correctos. Se muestra una ventana que confirma el correcto agendado del paciente, donde el usuario puede elegir ingresar un nuevo paciente, o volver al inicio.
