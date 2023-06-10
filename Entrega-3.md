@@ -1,6 +1,6 @@
 # Entrega 3
 
-![Entrega 3 diagrama](https://github.com/mlucas94/AgendaConsultorioTIP-documentacion/assets/48971394/c2e276d6-dd83-4392-957e-600ff3e32628)
+![Entrega 3](https://github.com/mlucas94/AgendaConsultorioTIP-documentacion/assets/48971394/4c6cec3b-3357-4970-af94-ce057b517e11)
 
 * Como usuario, puedo navegar a la pantalla de pacientes. Allí puedo ingresar parcialmente el nombre o documento de un paciente, y el sistema traerá los pacientes cuyos nombres o documentos sean similares a lo ingresado. Al hacer click sobre una de las opciones que me trae, el sistema traerá los datos del paciente, y los archivos asociados a este.
 
